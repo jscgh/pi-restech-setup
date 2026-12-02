@@ -4,5 +4,6 @@
   "defaultMaxTurns": 0,
   "graceTurns": 5,
   "defaultJoinMode": "smart",
+  "workflowToolExposure": "skill",
   "schedulingEnabled": false
 }

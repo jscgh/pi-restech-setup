@@ -16,6 +16,18 @@ Before building from scratch, quickly check the repository, available tools,
 relevant docs/registries, and the web. Keep the search proportional; prefer a
 suitable maintained solution.
 
+## Efficient, reliable work
+
+- Search for relevant files and symbols before broad reads; read known targets
+  directly. Reuse unchanged content already in context. Summarize large logs,
+  retaining relevant diagnostics and enough surrounding context to reason safely.
+- Batch independent reads and checks when supported. Keep dependent actions
+  sequential; do not add work merely to fill a batch.
+- Run relevant tests and required project checks. Repeat or expand verification
+  when changes, failures, or unresolved concerns warrant it; report unrun checks.
+- In session handoffs, preserve objectives, constraints, decisions, relevant file
+  paths, next steps, and verification status (passed, failed, or not run).
+
 ## Publishing to remote hosts — always ask first
 
 Never mutate shared/remote state without my **explicit approval in this

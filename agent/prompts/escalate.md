@@ -1,5 +1,5 @@
 ---
-description: Explicitly escalate a hard problem to GPT-5.6 Sol
+description: Explicitly escalate a hard problem to GPT-6.2 Sol
 argument-hint: "<problem>"
 ---
 

@@ -15,9 +15,14 @@
   "enabledModels": [
     "restech/glm-5.3-flash",
     "openai-codex/gpt-6-luna",
-    "openai-codex/gpt-6-astra",
-    "openai-codex/gpt-6.1-sol"
+    "openai-codex/gpt-6.2-astra",
+    "openai-codex/gpt-6.2-sol"
   ],
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true
+  },
   "hideThinkingBlock": true,
   "defaultThinkingLevel": "low"
 }
